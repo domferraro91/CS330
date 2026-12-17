@@ -1,2 +1,21 @@
-# CS330
-Comp Graphic and Visualization
+1. How do I approach designing software?
+
+Working on this project helped me understand the importance of planning and breaking a larger project into smaller, manageable parts. One new design skill I developed was learning how to take a real-world object and break it down into basic 3D shapes that could be combined to create a recognizable model. Since I am a mechanic, I chose to recreate a mechanic's workbench with tools that I am familiar with and interested in. I used a reference image to help determine the placement, proportions, and appearance of the objects in my scene.
+
+The design process I followed started with identifying the objects I wanted to include and determining which primitive shapes would work best for creating them. From there, I worked on positioning the objects, applying textures and materials, and adjusting the lighting to make the scene look more realistic. I also made adjustments along the way to improve the overall appearance and organization of the scene.
+
+In future projects, I can apply this same approach by starting with a clear plan, breaking complex problems into smaller components, and building each part individually before putting everything together. This should help me work more efficiently and avoid becoming overwhelmed when working on larger software projects.
+
+2. How do I approach developing programs?
+
+One of the biggest development strategies I used during this project was organizing my code into separate functions and C++ classes. Instead of keeping all the drawing instructions in one large section of code, I created individual classes for the wrench, hammer, socket, and pry tool. This made each object easier to manage and allowed me to keep the main rendering function shorter and more organized. I also started using named constants instead of repeatedly entering numerical values throughout the code.
+
+Iteration played a major role in completing this project. I frequently had to adjust object dimensions, positions, rotations, textures, and lighting to get the results I wanted. I also tested individual objects as I worked on them to make sure they appeared correctly before moving on to the next one. When something did not look or work the way I expected, I went back through the code, made changes, and tested it again.
+
+Throughout the milestones, my approach to developing code changed quite a bit. In the beginning, I was more focused on getting the objects created and making the scene function properly. As the project progressed, I began paying more attention to code readability, organization, and reusability. I refactored portions of my code, created separate classes for the objects, added checks when loading textures, and improved the organization of the lighting setup. By the end of the project, I had a better understanding that writing good code is not just about getting a program to work, but also making sure it is organized, maintainable, and easier for someone else to understand.
+
+3. How can computer science help me in reaching my goals?
+
+Computational graphics and visualizations have given me a better understanding of how programming can be used to create interactive 3D environments. From an educational standpoint, this project helped strengthen my C++ programming skills and gave me practical experience with object-oriented programming, transformations, lighting, textures, and camera controls. These are skills I can continue building on as I progress through my computer science education. I also have a better understanding of how to approach complex problems and break them down into smaller pieces.
+
+Professionally, I can see these skills being useful in both my current experience as a mechanic and my future career goals. I am interested in eventually pursuing software engineering, potentially working for a defense company. Computational graphics could be useful in areas such as simulation software, 3D visualization, equipment modeling, and training applications. Being able to create realistic environments and understand how objects interact within a virtual space could be valuable in those fields. This project helped me see how the programming concepts I am learning can be applied to real-world applications, and it has made me more interested in continuing to develop my software engineering skills.
